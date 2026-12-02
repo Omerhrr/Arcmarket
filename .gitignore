@@ -40,3 +40,6 @@ scripts/e2e_browser.sh
 Thumbs.db
 .idea/
 .vscode/
+
+# ---- one-off diagnostics ----
+scripts/diag_*.sh

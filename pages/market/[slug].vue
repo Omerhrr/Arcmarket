@@ -132,7 +132,7 @@ useHead(() => ({ title: market.value ? `${market.value.question} — arcmarket` 
 
 <template>
   <div class="mx-auto max-w-7xl px-4 sm:px-6 py-6">
-    <div v-if="loading" class="grid lg:grid-cols-[1fr_380px] gap-6">
+    <div v-if="loading" class="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-6">
       <div class="space-y-4">
         <div class="skeleton h-8 w-3/4" />
         <div class="skeleton h-[320px] w-full rounded-2xl" />
@@ -140,7 +140,7 @@ useHead(() => ({ title: market.value ? `${market.value.question} — arcmarket` 
       <div class="skeleton h-[430px] w-full rounded-2xl" />
     </div>
 
-    <div v-else-if="market" class="grid lg:grid-cols-[1fr_380px] gap-6 items-start">
+    <div v-else-if="market" class="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-6 items-start">
       <!-- LEFT -->
       <div class="min-w-0 space-y-4">
         <div>

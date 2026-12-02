@@ -107,7 +107,7 @@ useHead({ title: 'arcmarket — Trade on what happens next' })
         class="panel panel-hover relative overflow-hidden block p-6 sm:p-8">
         <div class="absolute inset-0 opacity-[0.07] pointer-events-none"
           :style="{ background: `radial-gradient(700px 300px at 85% 0%, ${featured.color}, transparent 65%)` }" aria-hidden="true"></div>
-        <div class="relative grid lg:grid-cols-2 gap-6 items-center">
+        <div class="relative grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
           <div>
             <div class="flex items-center gap-2 mb-3">
               <span class="text-[10px] font-extrabold uppercase tracking-widest text-arc border border-arc/40 bg-arc/10 rounded-full px-2.5 py-1">
@@ -140,7 +140,7 @@ useHead({ title: 'arcmarket — Trade on what happens next' })
       </NuxtLink>
     </section>
 
-    <div class="grid lg:grid-cols-[1fr_300px] gap-6">
+    <div class="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
       <!-- markets grid -->
       <section aria-label="Markets">
         <div class="flex flex-wrap items-center gap-2 mb-4">
