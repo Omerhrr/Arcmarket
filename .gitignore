@@ -1,0 +1,42 @@
+# ---- Dependencies ----
+node_modules/
+
+# ---- Nuxt / frontend build artifacts ----
+.nuxt/
+.output/
+.data/
+dist/
+
+# ---- Secrets & environment ----
+.env
+.env.*
+!.env.example
+backend/.secret
+
+# ---- Runtime artifacts: databases & logs ----
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ---- Sandbox workspace dirs (not part of the app) ----
+skills/
+download/
+upload/
+agent-ctx/
+
+# ---- Sandbox-only tooling ----
+scripts/e2e_browser.sh
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

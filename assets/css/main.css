@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink-950 text-paper font-sans antialiased;
+  background-image:
+    radial-gradient(1200px 500px at 70% -10%, rgba(139, 92, 246, 0.07), transparent 60%),
+    radial-gradient(1000px 460px at 10% -10%, rgba(20, 184, 166, 0.08), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* thin custom scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2e3a4d transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2e3a4d;
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@layer components {
+  .panel {
+    @apply bg-ink-850 border border-ink-600 rounded-2xl shadow-card;
+  }
+  .panel-hover {
+    @apply transition-colors hover:bg-ink-800 hover:border-ink-500;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition
+      focus:outline-none focus-visible:ring-2 focus-visible:ring-arc/60
+      disabled:opacity-50 disabled:pointer-events-none select-none;
+    min-height: 44px;
+  }
+  .btn-primary {
+    @apply btn bg-arc text-ink-950 hover:bg-teal-400 px-4;
+  }
+  .btn-ghost {
+    @apply btn bg-ink-700 text-paper hover:bg-ink-600 border border-ink-600 px-4;
+  }
+  .btn-yes {
+    @apply btn bg-yes text-ink-950 hover:bg-green-400 px-4;
+  }
+  .btn-no {
+    @apply btn bg-no text-white hover:bg-red-400 px-4;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-medium transition
+      focus:outline-none focus-visible:ring-2 focus-visible:ring-arc/60;
+    min-height: 36px;
+  }
+  .input {
+    @apply w-full bg-ink-900 border border-ink-600 rounded-xl px-3.5 py-2.5 text-paper placeholder:text-mist-dim
+      focus:outline-none focus:border-arc/70 focus:ring-2 focus:ring-arc/20 transition;
+    min-height: 44px;
+  }
+  .label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-mist mb-1.5;
+  }
+  .skeleton {
+    @apply animate-pulse rounded-lg bg-ink-700;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}

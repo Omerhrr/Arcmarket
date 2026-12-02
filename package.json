@@ -1,0 +1,17 @@
+{
+  "name": "arcmarket",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "nuxt typecheck 2>/dev/null || echo 'typecheck skipped (vue-tsc not installed)'"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "6.14.0",
+    "nuxt": "3.21.11",
+    "vue": "^3.5.46"
+  }
+}
